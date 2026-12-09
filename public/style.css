@@ -1,0 +1,112 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: #75bce8;
+}
+
+#menu {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(#77c9f2, #b6e3ff);
+    color: white;
+    text-align: center;
+}
+
+#menu h1 {
+    font-size: 48px;
+    color: #fff;
+    text-shadow: 4px 4px #477d32;
+}
+
+#menu p {
+    text-shadow: 1px 2px #477d32;
+}
+
+#username {
+    width: 260px;
+    padding: 14px;
+    border: 3px solid #555;
+    font-size: 16px;
+    margin: 15px;
+}
+
+button {
+    padding: 14px 40px;
+    border: 3px solid #555;
+    background: #65b832;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px #356b20;
+}
+
+button:hover {
+    background: #79d13e;
+}
+
+#hud {
+    display: none;
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    color: white;
+    text-shadow: 2px 2px black;
+}
+
+#brand {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+#coordinates {
+    position: absolute;
+    top: 50px;
+    left: 15px;
+}
+
+#hotbar {
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 5px;
+}
+
+.slot {
+    width: 55px;
+    height: 55px;
+    background: #333b;
+    border: 3px solid #aaa;
+    display: grid;
+    place-items: center;
+    font-size: 27px;
+}
+
+.slot.selected {
+    border: 4px solid white;
+    background: #777b;
+}
+
+#help {
+    position: absolute;
+    bottom: 8px;
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+}
