@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINECRAFT NET</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="menu">
+        <h1>MINECRAFT NET</h1>
+        <p>A multiplayer block-building adventure</p>
+        <input id="username" placeholder="Enter your username" maxlength="20">
+        <button id="playButton">PLAY GAME</button>
+        <p id="status">Ready to explore?</p>
+    </div>
+
+    <div id="hud">
+        <div id="brand">MINECRAFT NET</div>
+        <div id="coordinates">X: 0 Y: 0 Z: 0</div>
+        <div id="hotbar">
+            <div class="slot selected">🟩</div>
+            <div class="slot">🟫</div>
+            <div class="slot">⬜</div>
+            <div class="slot">🪨</div>
+            <div class="slot">🟨</div>
+        </div>
+        <div id="help">WASD: Move | SPACE: Jump | Mouse: Look | Left click: Break | Right click: Place</div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
